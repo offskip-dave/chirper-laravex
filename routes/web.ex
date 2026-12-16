@@ -25,7 +25,9 @@ defmodule Routes.Web do
         "/register",
         fn _request ->
           ChirperView.render("auth/register", %{"title" => "Register"})
-        end, name: "register")
+        end,
+        name: "register"
+      )
 
       Router.post("/register", &Register.__invoke__/1)
 
@@ -33,7 +35,9 @@ defmodule Routes.Web do
         "/login",
         fn _request ->
           ChirperView.render("auth/login", %{"title" => "Sign In"})
-        end, name: "login")
+        end,
+        name: "login"
+      )
 
       Router.post("/login", &Login.__invoke__/1)
     end)
