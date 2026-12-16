@@ -21,15 +21,19 @@ defmodule Routes.Web do
     end)
 
     Router.group([middleware: ["web", "guest"]], fn ->
-      Router.get("/register", fn _request ->
-        ChirperView.render("auth/register", %{"title" => "Register"})
-      end, name: "register")
+      Router.get(
+        "/register",
+        fn _request ->
+          ChirperView.render("auth/register", %{"title" => "Register"})
+        end, name: "register")
 
       Router.post("/register", &Register.__invoke__/1)
 
-      Router.get("/login", fn _request ->
-        ChirperView.render("auth/login", %{"title" => "Sign In"})
-      end, name: "login")
+      Router.get(
+        "/login",
+        fn _request ->
+          ChirperView.render("auth/login", %{"title" => "Sign In"})
+        end, name: "login")
 
       Router.post("/login", &Login.__invoke__/1)
     end)

@@ -25,12 +25,14 @@ defmodule Database.Seeders.DatabaseSeeder do
 
     App.Models.Chirp.create(%{
       "user_id" => ada.id,
-      "message" => "The Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers."
+      "message" =>
+        "The Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers."
     })
 
     App.Models.Chirp.create(%{
       "user_id" => grace.id,
-      "message" => "The most dangerous phrase in the language is: we have always done it this way."
+      "message" =>
+        "The most dangerous phrase in the language is: we have always done it this way."
     })
 
     App.Models.Chirp.create(%{

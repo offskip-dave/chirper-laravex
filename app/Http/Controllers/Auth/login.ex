@@ -10,7 +10,8 @@ defmodule App.Http.Controllers.Auth.Login do
         "password" => "required"
       })
 
-    credentials = Map.put(credentials, "remember", Laravex.Http.Request.boolean(request, "remember"))
+    credentials =
+      Map.put(credentials, "remember", Laravex.Http.Request.boolean(request, "remember"))
 
     case Laravex.Auth.Guard.attempt(credentials, request) do
       {:ok, _user, logged_in} ->
